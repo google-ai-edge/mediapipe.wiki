@@ -89,7 +89,7 @@ angle and occlusions.
 You can find more information about the face landmark model in this
 [paper](https://arxiv.org/abs/1907.06724).
 
-![face_mesh_android_gpu.gif](https://github.com/google/mediapipe/blob/master/docs/images/face_mesh_android_gpu.gif)   |
+![face_mesh_android_gpu.gif](https://github.com/google/mediapipe/blob/master/docs/images/mobile/face_mesh_android_gpu.gif)   |
 :------------------------------------------------------------------------: |
 *Fig 2. Face landmarks: the red box indicates the cropped area as input to the landmark model, the red dots represent the 468 landmarks in 3D, and the green lines connecting landmarks illustrate the contours around the eyes, eyebrows, lips and the entire face.* |
 
